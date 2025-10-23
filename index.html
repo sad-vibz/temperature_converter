@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature converter</title>
+    <link rel="stylesheet" href="../CSS/temperature.css">
+</head>
+<body>
+    <div class="for_flex">
+        <div class="main_container" id="mn_cont">
+            <h1>Temperature Converter</h1>
+            <input type="number" id="tmp_inp" placeholder="Enter the temperature"><br>
+            <!-- <select name="" id="temp_options">
+                <option value="c_to_f">Celsius to Farenheit</option>
+                <option value="f_to_c">Farenheit to Celsius</option>
+            </select> -->
+
+            <input type="radio" name="selector" id="c_to_f" onclick="f_unit_F()" checked>
+            <label for="c_to_f">Celsius to Farenheit</label><br>
+            
+            <input type="radio" name="selector" id="f_to_c" onclick="c_unit_C()">
+            <label for="f_to_c">Farenheit to Celsius</label><br>
+            <button id="sub_btn" onclick="convert()">Convert</button>
+            <h2 id="result_spc"><span id="num_res">0.0</span>&deg <span id="unit">F</span></h2>
+        </div>
+    </div>
+
+
+    <script src="../JS/temperature.js"></script>
+</body>
+</html>
